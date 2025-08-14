@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud con LocalStorage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h2>Crud Pedidos</h2>
+    <form id="pedidoForm">
+        <input type="text" id="cliente" placeholder="Cliente" required>
+        <select id="producto" required>
+            <option value="">Producto</option>
+            <option value="Hamburguesa">Hamburguesa</option>
+            <option value="Perro">Perro</option>
+            <option value="Arepa con todo">Arepa con todo</option>
+            <option value="Salchipapa">Salchipapa</option>
+            <option value="picada">picada</option>
+            <option value="burritos">burritos</option>
+        </select>
+        <input type="number" id="precio" placeholder="Precio" required>
+        <input type="text" id="imagen" placeholder="Imagen (URL)">
+        <input type="text" id="descripcion" placeholder="Observacion">
+        <button type="submit" id="btnGuardar">Guardar Pedido</button>
+        <button type="button" id="btnActualizar" style="display:none;">Actualizar Pedido</button>
+    </form>
+    <input type="text" id="buscador" placeholder="Buscar...">
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Cliente</th>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Imagen</th>
+                <th>Descripcion</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tablaPedidos"></tbody>
+    </table>
+    <script src="localstorage.js"></script>
+</body>
+</html>
